@@ -1,0 +1,15 @@
+[project]
+name = "ecs-bundle-files"
+version = "0.1.0"
+description = "Test project for verifying @ecs include_files feature (PR #20551)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "prefect",
+    "prefect-aws",
+    "pyyaml",
+]
+
+[tool.uv.sources]
+prefect-aws = { git = "https://github.com/PrefectHQ/prefect.git", subdirectory = "src/integrations/prefect-aws", rev = "feat/bundles-include-files" }
+prefect = { git = "https://github.com/PrefectHQ/prefect.git", rev = "feat/bundles-include-files" }

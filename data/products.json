@@ -1,0 +1,5 @@
+[
+  {"id": "SKU001", "name": "Widget A", "price": 19.99, "in_stock": true},
+  {"id": "SKU002", "name": "Widget B", "price": 29.99, "in_stock": true},
+  {"id": "SKU003", "name": "Gadget X", "price": 49.99, "in_stock": false}
+]

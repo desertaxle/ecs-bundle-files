@@ -1,0 +1,18 @@
+app:
+  name: "ECS Bundle Files Test"
+  version: "1.0.0"
+  environment: "development"
+
+database:
+  host: "localhost"
+  port: 5432
+  name: "testdb"
+
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+
+features:
+  enable_caching: true
+  max_retries: 3
+  timeout_seconds: 30
